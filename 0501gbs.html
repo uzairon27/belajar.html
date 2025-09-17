@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Bootstrap</title>
+    <link rel="shortcut icon" href="img/bootstrap-logo-shadow.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body>
+    <h1>Belajar Bootstrap</h1>
+    <div class="container-md">
+        <h2>Testing</h2>
+    </div>
+    <div class="container">Container only</div>
+    <div class="container-sm">100% wide until small breakpoint</div>
+    <div class="container-md">100% wide until medium breakpoint</div>
+    <div class="container-lg">100% wide until large breakpoint</div>
+    <div class="container-xl">100% wide until extra large breakpoint</div>
+    <div class="container-xxl">100% wide until extra extra large breakpoint</div>
+    <div class="container-fluid">Container Fluid</div>
+
+    <div class="container text-center">
+        <div class="row">
+            <div class="col" style="background: grey;">
+                Kolom
+            </div>
+            <div class="col" style="background: aqua;">
+                Kolom
+            </div>
+            <div class="col" style="background: grey;">
+                Kolom
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="container text-center">
+        <div class="row">
+            <div class="col" style="background: orange;">
+                1 of 2
+            </div>
+            <div class="col" style="background: yellow;">
+                2 of 2
+            </div>
+        </div>
+        <div class="row">
+            <div class="col" style="background: green;">
+                1 of 3
+            </div>
+            <div class="col" style="background: cyan;">
+                2 of 3
+            </div>
+            <div class="col" style="background: grey;">
+                3 of 3
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="container text-center">
+        <div class="row">
+            <div class="col" style="background: silver;">
+                1 of 3
+            </div>
+            <div class="col-6" style="background: sandybrown;">
+                2 of 3 (wider)
+            </div>
+            <div class="col" style="background: brown;">
+                3 of 3
+            </div>
+        </div>
+        <div class="row">
+            <div class="col" style="background: aquamarine;">
+                1 of 3
+            </div>
+            <div class="col-5" style="background: orange;">
+                2 of 3 (wider)
+            </div>
+            <div class="col" style="background: gray;">
+                3 of 3
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="container text-center">
+        <div class="row align-items-start" style="height: 200px; background: goldenrod;">
+            <div class="col" style="background: cyan;">
+                One of three columns
+            </div>
+            <div class="col" style="background: gray;">
+                One of three columns
+            </div>
+            <div class="col" style="background: cyan;">
+                One of three columns
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="container text-center">
+        <div class="row align-items-center" style="height: 200px; background: goldenrod;">
+            <div class="col" style="background: cyan;">
+                One of three columns
+            </div>
+            <div class="col" style="background: gray;">
+                One of three columns
+            </div>
+            <div class="col" style="background: cyan;">
+                One of three columns
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="container text-center">
+        <div class="row align-items-end" style="height: 200px; background: goldenrod;">
+            <div class="col" style="background: cyan;">
+                One of three columns
+            </div>
+            <div class="col" style="background: gray;">
+                One of three columns
+            </div>
+            <div class="col" style="background: cyan;">
+                One of three columns
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="container text-center">
+        <div class="row" style="height: 200px; background: khaki;">
+            <div class="col align-self-start" style="background: blue;">
+                One of three columns
+            </div>
+            <div class="col align-self-center" style="background: blue;">
+                One of three columns
+            </div>
+            <div class="col align-self-end" style="background: blue;">
+                One of three columns
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="container">
+        <div class="row">
+            <div class="col-9" style="background: burlywood;">.col-9</div>
+            <div class="col-4" style="background: blue;">.col-4<br>Since 9 + 4 = 13 &gt; 12, this 4-column-wide div gets
+                wrapped onto a new line as one contiguous unit.</div>
+            <div class="col-6" style="background: brown;">.col-6<br>Subsequent columns continue along the new line.
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="container text-center">
+        <div class="row">
+            <div class="col-md-4" style="background: chartreuse;">.col-md-4</div>
+            <div class="col-md-4 ms-auto" style="background: chartreuse;">.col-md-4 .ms-auto</div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 ms-md-auto" style="background: coral;">.col-md-3 .ms-md-auto</div>
+            <div class="col-md-3 ms-md-auto" style="background: coral;">.col-md-3 .ms-md-auto</div>
+        </div>
+        <div class="row">
+            <div class="col-auto me-auto" style="background:chartreuse;">.col-auto .me-auto</div>
+            <div class="col-auto" style="background: chartreuse;">.col-auto</div>
+        </div>
+    </div>
+    <h3>Standalone Color</h3>
+    <div class="clearfix">
+        <img src="img/rgi.jpg" class="col-md-6 float-md-end mb-3 ms-md-3 img rounded"
+            alt="Teknik Komputer dan Jaringan A32">
+
+        <p>
+            A paragraph of placeholder text. We're using it here to show the use of the clearfix class. We're adding
+            quite a few meaningless phrases here to demonstrate how the columns interact here with the floated image.
+        </p>
+
+        <p>
+            As you can see the paragraphs gracefully wrap around the floated image. Now imagine how this would look with
+            some actual content in here, rather than just this boring placeholder text that goes on and on, but actually
+            conveys no tangible information at. It simply takes up space and should not really be read.
+        </p>
+
+        <p>
+            And yet, here you are, still persevering in reading this placeholder text, hoping for some more insights, or
+            some hidden easter egg of content. A joke, perhaps. Unfortunately, there's none of that here.
+        </p>
+        <p>
+            Rumah Gemilang Indonesia (RGI), berdiri di lahan wakaf seluas 2.300 meter persegi yang bertempat di Kampung
+            Kebon Kopi, Kelurahan Pengasinan, Kecamatan Sawangan, Kota Depok Jawa Barat. Rumah Gemilang Indonesia
+            merupakan sebuah unit program pemberdayaan dan pusat pelatihan (empowering and training center) di bawah
+            direktorat Program Lembaga Amil Zakat Nasional Alazhar. Secara resmi, RGI mulai beroperasi sejak 1 Juni 2009
+            dengan melakukan sosialisasi kepada masyarakat. Sebagai bagian dari program pemberdayaan Lembaga Amil Zakat
+            Nasional Alazhar, RGI mengadopsi model pesantren yang fokus pada penyelenggaraan pendidikan non formal dalam
+            kemasan short course (kursus singkat). Perpaduan ini bertujuan agar para peserta pelatihan RGI tidak hanya
+            menyerap pengetahuan dan keterampilan unggul yang menjadi pondasi masa depan mereka, tapi juga memiliki
+            pengetahuan akidah islam yang baik. Rumah Gemilang Indonesia saat ini membuka enam jurusan yaitu:
+        <p>
+            <b>1. Kelas tata buana
+                Disini siwa akan belajar keterampilan mengenai dunia fashion merancang sebuah pola dan mengoprasikan
+                mesin
+                jahit
+            </b>
+        </p>
+        <p>
+            <b>2. Kelas fotografi dan videografi
+                Disini siswa akan belajar keterampilan mengenai editing foto dan video. Pengambilan foto dan video
+                secara
+                benar dan profesional.
+            </b>
+        </p>
+        <p>
+            <b>3. Kelas desai grafis
+                Disini siswa akan belajar keterampilan mengenai bagaimana menjadi seorang desainer handal.
+            </b>
+        </p>
+        <p>
+            <b>4. Kelas teknik computer dan jaringan
+                Disini siswa akan belajar keterampilan mengenai dunia IT seperti jaringan, web, mikrotik, hadware dan
+                sopware.
+            </b>
+        </p>
+        <p>
+            <b>5. Kelas aplikasi perkantoran
+                Disini siswa akan belajar keterampilan mengenai beberapa aplikasi yang ada di perkantoran seperti akun
+                sosial media dan Microsoft Office.
+            </b>
+        </p>
+        <p>
+            <b>6. Kelas otomotif
+                Disini siswa akan belajar keterampilan mengenai dunia mekanik dan perbengkelan seperti belajar kerja
+                mesin,
+                kelistrikan, service dan manajemen bengkel.
+            </b>
+        </p>
+
+        SEJARAH YPI
+
+        Yayasan Pesantren Islam (YPI) Al-Azhar didirikan pada tanggal 7 April 1952 oleh 14 orang tokoh Islam dan
+        pemuka masyarakat di Jakarta, dengan nama Yayasan Pesantren Islam. Salah seorang pencetus gagasan pendirian
+        yayasan ini adalah dr. Syamsuddin, Menteri Sosial RI ketika itu, yang didukung oleh Sjamsuridjal, yang pada
+        waktu itu adalah Walikota Jakarta Raya. Sedangkan nama-nama pendiri yayasan selengkapnya adalah: Soedirdjo,
+        Tan In Hok, Gazali Syahlan, H. Sjuaib Sastradiwirja, Abdullah Salim, Rais Chamis, Ganda, Kartapradja,
+        Sardjono, H. Sulaiman Rasjid, Faray Martak, Jacub Rasjid, Hasan Argubie dan Hariri Hady.
+
+        yayasan Pesantren Islam memperoleh sebidang tanah yang terletak di daerah Kebayoran yang pada waktu itu
+        merupakan daerah satelit dari Ibukota Jakarta. Di atas tanah itulah pada tahun 1953 mulai dilaksanakan
+        pembangunan sebuah masjid besar dan rampung pada tahun 1958, yang kemudian dinamakan Masjid Agung Kebayoran.
+        Pada tahun 1961 Mahmoud Syaltout, Grand Syekh Al-Azhar Cairo ketika itu, mengunjungi tanah air sebagai tamu
+        negara dan menyempatkan diri singgah di Masjid Agung Kebayoran. Kedatangan beliau disambut oleh sahabatnya
+        Buya Prof. Dr. Hamka, Imam Masjid Agung Kebayoran, yang dua tahun sebelumnya dianugrahi gelar Doctor Honoris
+        Causa (Ustadziyah Fakhriyah) oleh Universitas Al-Azhar Cairo. Dalam kesempatan itu Syekh Prof. Dr. Mahmoud
+        Syaltout berkenan memberikan nama Al-Azhar untuk masjid tersebut sehingga nama resminya menjadi Masjid Agung
+        Al-Azhar.
+
+        Seiring dengan perkembangan zaman dan kebutuhan umat, aktifitas di Masjid Agung Al-Azhar terus tumbuh dan
+        berkembang. Awalnya kegiatan ibadah dan dakwah hanya diikuti oleh masyarakat sekitar, termasuk para pengayuh
+        beca dan kuli bangunan. Kini jamaah Masjid Agung Al-Azhar datang dari berbagai lapisan umat, tidak saja
+        mereka yang bermukim di kawasan elite Kebayoran Baru, Jakarta Selatan, bahkan dari luar daerah seperti
+        Tangerang, Bekasi , Depok, Bogor dan lain-lain. Semaraknya kegiatan-kegiatan pembinaan ummat dan syiar Islam
+        di Masjid Agung Al-Azhar tidak dapat dilepaskan dari peran Buya Prof. Dr. Hamka sebagai Imam Besar di masjid
+        ini. Figur Buya yang ceramah-ceramahnya senantiasa membawa kesejukan dengan pilihan kalimat-kalimat yang
+        santun, telah mengikat perhatian ummat di berbagai pelosok, terutama melalui acara Kuliah Subuh yang
+        disiarkan oleh RRI. Di samping membina berbagai aktifitas pengajian, majelis taklim, kursus-kursus agama
+        Islam, Buya Prof. Dr. Hamka juga mendorong tumbuh dan berkembangnya sekolah-sekolah Islam Al-Azhar yang
+        berpusat di kompleks Masjid Agung Al-Azhar. Kegiatan dakwah dan sekolah-sekolah tersebut, kian hari semakin
+        mendapat tempat di hati masyarakat dan menambah harum nama Al-Azhar di tengah-tengah ummat, tidak saja di
+        Ibukota Jakarta dan sekitarnya tapi juga sampai ke berbagai daerah di tanah air.
+
+        Buya Prof. Dr. Hamka yang kebetulan bertempat tinggal di Jl. Raden Patah III, Kebayoran Baru, Jakarta
+        Selatan, terletak bersebelahan dengan Masjid Agung Al-Azhar, telah memimpin pelaksanaan ibadah sehari-hari
+        dan pengajian di masjid tersebut sejak pertama kali digunakan pada tahun 1958. Kajian tafsir Al-Quran yang
+        merupakan materi Kuliah Shubuh setiap hari di Masjid Agung Al-Azhar dan kemudian dimuat secara bersambung
+        pada majalah Gema Islam sejak tahun 1962, akhirnya diterbitkan dengan nama Tafsir Al-Azhar sebanyak 30 juz
+        lengkap yang mendapat sambutan baik dari masyarakat hingga sekarang. Saat ini terdapat lebih dari 25
+        kelompok kegiatan yang sehari-hari menyemarakkan kehidupan beragama di kompleks Masjid Agung Al-Azhar,
+        dengan beragam bentuk dan corak aktifitas, seperti majelis taklim, pengajian, kursus, ceramah umum, diskusi,
+        pelayanan kesehatan, pelayanan jenazah, bimbingan perjalanan haji dan umrah, pencak silat, pendidikan formal
+        dari taman kanak-kanak hingga perguruan tinggi.
+
+        LEMBAGA AMIL ZAKAT AL AZHAR
+
+        Lembaga Amil Zakat (LAZ) Al Azhar adalah satuan kerja yang dibentuk oleh Yayasan Pesantren Islam Al Azhar
+        yang bertujuan untuk memberdayakan masyarakat dhuafa melalui optimalisasi dana Zakat, Infaq, Sedekah dan
+        dana sosial kemanusiaan lainnya yang dibenarkan oleh syariat agama dan sumber daya yang ada di masyarakat
+        dan bukan berorientasi pada pengumpulan profit bagi pengurus organisasi.
+
+        LAZ Al Azhar dibentuk oleh Badan Pengurus YPI Al Azhar pada 1 Desember 2004 melalui SK Nomor
+        079/XII/KEP/BP-YPIA/1425.2004 yang ditandatangani oleh Ketua Badan Pengurus YPI Al Azhar H. Rusydi Hamka dan
+        sekretaris H. Nasroul Hamzah dan telah mendapat pengukuhan sebagai Lembaga Zakat Skala Nasional oleh
+        Kementrian Agama Republik Indonesia melalui SK Menteri Agama RI Nomor 240 tahun 2016 Tanggal 23 Mei 2016.
+        </p>
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

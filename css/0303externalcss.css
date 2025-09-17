@@ -1,0 +1,26 @@
+.data {  
+    color: gray;
+    font-family: ani;
+    font-size: 15pt;
+}
+
+#CSS {
+    background:blueviolet;
+    color: black;
+    font-family: jamrul;
+}
+
+h1,h2,h3{
+    color: brown;
+    font-family: mandali;
+
+}
+
+form{
+    background: grey url('img/botak.png');
+}
+
+input{
+    background: aquamarine;
+    color: chocolate;
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal CSS</title>
+    <link rel="shortcut icon" href="img/download (2).jpeg" type="image/x-icon">
+    <style>
+        .data {  
+            color: green;
+            background: chartreuse;
+        }
+
+        #CSS {
+            background-color: blueviolet;
+            font-family: Mandali ;
+        }
+
+        h1 {
+            color: blue;
+            font-family: Ani;
+
+        }
+
+        h2{
+            color: darkmagenta;
+            font-family: manjari;
+        }
+
+        form{
+            background: grey url('img/botak.png');
+        }
+
+    </style>
+
+</head>
+<body>
+    <h1>CSS</h1>
+    <h2>Internal CSS</h2>
+
+    <h1>Belajar Form</h1>
+    <form action="#" method="get" autocomplete="on" enctype="multipart/form-data">
+        <fieldset>
+            <legend><b>Data Pribadi</b></legend>
+        <div>
+        <label for="">Nama :</label>
+        <input type="text" name="nama" placeholder="Nama Lengkap"> 
+        </div>
+        <div>
+        <label for="">Tempat Lahir :</label>
+        <input type="text" name="tempat_lahir" placeholder="Sebutkan Kota Anda"> 
+        </div>
+        <div>
+           <label for="">Tanggal Lahir</label>
+           <input type="date" name="tanggal_lahir" placeholder="sebutkan tangggal lahir anda"> 
+        </div>
+        <div>
+            <label for="">Jenis Kelamin :</label>
+            <input type="radio" name="jk" value="Laki-Laki" required>Laki-laki
+            <input type="radio" name="jk" value="Perempuan" required>Perempuan
+        </div>
+        <div>
+            <label for="">Alamat</label>
+            <textarea name="alamat" cols="2pt" rows="2pt"></textarea>
+        </div>
+        <div>
+            <label for="">hobi :</label>
+            <input type="checkbox" name="hobi[]" value="Renang">Renang
+            <input type="checkbox" name="hobi[]" value="Pingpong">Pingpong
+            <input type="checkbox" name="hobi[]" value="Badminton">Badminton
+            <input type="checkbox" name="hobi[]" value="Sepak Bola">Sepak Bola
+        </div>
+        </fieldset>
+        <div>
+            <label for="">Jumlah Keluarga</label>
+            <input type="number" name="jumlah_keluarga" min="1" max="10" placeholder="Jumlah Anggota Keluarga">
+        </div>
+        <div>
+            <label for="">Email</label>
+            <input type="email" name="Email" size="30">
+        </div>
+        <div>
+            <label for="">warna kesukaan</label>
+            <input type="color" name="warna">
+        </div>
+        <div>
+            <label for="">Pilihan Jurusan</label>
+            <select name="Jurusan" required>
+                <option value="">Pilihan Jurusan</option>
+                <option value="Tata Busana">Tata Busana</option>
+                <option value="Fotografi dan Vidiografi">Fotografi dan Vidiografi</option>
+                <option value="Desain Grafis">Desain Grafis</option>
+                <option value="Teknik Komputer dan Jaringan">Teknik Komputer dan Jaringan</option>
+                <option value="Aplikasi Perkantoran">Aplikasi Perkantoran</option>
+                <option value="Teknik Sepeda Motor">Teknik Sepeda Motor</option>
+            </select>
+        </div>
+
+
+        <div>
+            <input type="reset">
+           <input type="submit" value="Simpan" name="simpan">
+           <button>Ini Tombol</button>
+        </div>
+
+    </form>
+    Internal CSS <b class="data">adalah kode CSS </b> ditulis <i id="CSS">di dalam tag dan kode HTML</i> dituliskan di bagian atas (header) file HTML. Internal CSS dapat digunakan untuk membuat tampilan pada satu halaman website dan tidak digunakan pada halaman website yang lain.
+
+
+    
+</body>
+</html>
